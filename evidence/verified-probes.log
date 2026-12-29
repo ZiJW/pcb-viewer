@@ -1,0 +1,14 @@
+center          full readout: True -> True
+corner          full readout: False -> True
+outside         visible nodes: 1 -> 0
+touch           full readout: False -> True
+right           full readout: False -> True
+bottom          full readout: False -> True
+left            full readout: True -> True
+top             full readout: True -> True
+top-right       full readout: False -> True
+bottom-left     full readout: False -> True
+back            full readout: True -> True
+zoom            full readout: False -> True
+narrow          full readout: False -> True
+12 paired browser screenshots + leave check passed
